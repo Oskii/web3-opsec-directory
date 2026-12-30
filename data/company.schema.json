@@ -120,6 +120,15 @@
         }
       }
     },
+    "standards": {
+      "type": "array",
+      "description": "Standards displayed by the company directory.",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": ["SEAL", "W3OS", "DARC", "SOC2"]
+      }
+    },
     "badges": {
       "type": "array",
       "description": "Recognition badges from external organizations (e.g. seal-partner).",
