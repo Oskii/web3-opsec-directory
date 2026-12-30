@@ -1,7 +1,7 @@
 {
   "slug": "hackerbane",
   "name": "Hackerbane",
-  "description": "Hackerbane audits smart contracts, blockchain clients, and the software around them, and prepares the evidence for DORA, SOC 2, ISO 27001, and CCSS. Published reports cover Solidity, Rust, and Move systems. The firm is in Dubai.",
+  "description": "Hackerbane audits smart contracts, blockchain clients, and the software around them, and prepares the evidence for DORA, SOC 2, ISO 27001, and CCSS. Published reports cover Solidity contracts and Rust clients. The firm is in Dubai.",
   "website": "https://hackerbane.com",
   "logo": "",
   "services": [
@@ -17,6 +17,9 @@
   "github": "https://github.com/hackerbane-audits",
   "twitter": "https://x.com/hackerbane",
   "open_source_repos": [
-    "https://github.com/hackerbane-audits/public-reports"
+    {
+      "name": "Hackerbane public audit reports",
+      "url": "https://github.com/hackerbane-audits/public-reports"
+    }
   ]
 }
